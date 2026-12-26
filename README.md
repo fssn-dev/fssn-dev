@@ -1,62 +1,20 @@
+Fabio dos Santos Nunes
 
-<h1 align="center">Fabio dos Santos Nunes</h1>
 
-<h2 align="center">Front End Developer</h2>
+Systems, Security & AI Tooling Engineer
+I build low-overhead developer tools, static analysis pipelines, and deterministic backend systems designed to run efficiently on constrained hardware without unnecessary abstractions.
 
-<p align="center">
-  Javascript | HTML | CSS | GIT
-</p>
+Featured Project
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/fssn/" alt="LinkedIn Fabio dos Santos Nunes" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+• Hybrid DOD Static Security Auditor (update with the exact repository link)
+A three-stage static taint-analysis and secret-exposure pipeline built for zero-GPU environments and free-tier LLM rate limits. Pairs a zero-dependency Zig 0.16 Data-Oriented Design scanner (MultiArrayList SoA layout, flat contiguous string pools, single-arena allocation) with a Python orchestration layer for semantic LLM triage and gitleaks integration.
 
-<h2 align="center">About me</h2>
+Core Focus & Stack
 
-<p align="center">
-  I learn what i want for hobby, if it can be used in a constructive way, it's a bonus."
-</p>
+• Systems & Low-Level: Zig (Data-Oriented Design, cache-friendly memory layouts, POSIX IPC), Linux (Arch), Bash
+• Backend & Scripting: Python (standard library, static analysis, CLI automation), JavaScript / TypeScript
+• Security & AI Architecture: Static taint tracking, secret-exposure triage, deterministic-to-semantic LLM pipelines
 
-<p>
-  Personality Type: ISTP-A
-</p>
+Background & Notes
 
-<ul align="left"> What i'm currently learning:
-  <br></br>
-  <li>javaScript</li>
-  <li>HTML</li>
-  <li>CSS</li>
-  <li>React</li>
-  <li>Vue</li>
-  <li>Angular</li>
-  <li>S.O.L.I.D.</li>
-  <li>Korean (self-taught)</li>
-  <li>Arabic (self-taught)</li>
-</ul>
-<br>
-
-<p align="left">
-  <a align="left" href="https://github.com/anuraghazra/github-readme-stats">
-   <img 
-        align="center"
-        height="169em"
-        src="https://github-readme-stats.vercel.app/api/?username=fssn-dev&count_private=true&show_icons=true&theme=aura" alt"Fabio dos Santos Nunes GitHub Stats"/>
-  </a>
-  <a align="right" href="https://github.com/anuraghazra/github-readme-stats">
-    <img 
-         align="center"
-         height="169em"
-         src="https://git-hub-stats-local-git-main-fssn-dev.vercel.app/api/top-langs/?username=fssn-dev&&langs_count=8&theme=aura&layout=compact" alt="Fabio dos Santos Nunes Language Count"/>
-</a>  
-</p>
-
-  <a align="left" href="https://app.daily.dev/DailyDevTips">
-    <img src="https://github.com/fssn-dev/fssn-dev/blob/main/devcard.svg" width="350" alt="Fabio dos Santos Nunes Dev Card"/>
-  </a>
-  
-  <a align ="right" href="https://www.buymeacoffee.com/fssn">
-    <img src="https://img.buymeacoffee.com/button-api/?text=Buy me a tea&emoji=🍵&slug=fssn&button_colour=BD5FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00">
-  </a>
-<p>
+• Self-taught engineer driven by curiosity, systems internals, and edge-case analysis.
